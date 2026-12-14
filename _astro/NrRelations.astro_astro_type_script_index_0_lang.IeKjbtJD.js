@@ -1,0 +1,1 @@
+import{_ as e}from"./preload-helper.CVfkMyKi.js";import{A as o}from"./three.module.CeQgyJvD.js";window.THREE=o;const t=e(()=>import("./models3d.DkU9Fews.js"),[]),i=Object.freeze(Object.defineProperty({__proto__:null,ready:t},Symbol.toStringTag,{value:"Module"}));export{i as t};
